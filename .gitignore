@@ -1,0 +1,23 @@
+# --- Python / venv ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Dados (não versionar datasets nem features) ---
+data/raw/**
+data/processed_16k/**
+!data/.gitkeep
+!data/README.md
+
+# --- Resultados pesados (ex: checkpoints) ---
+results/**
+!results/.gitkeep
+!results/README.md
+
+# --- SO / Editor ---
+.DS_Store
+.vscode/
